@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OadTrip — Custom Domestic & International Tour Packages</title>
+  <meta name="description" content="Plan custom domestic and international trips with OadTrip. Compare itineraries, read traveler ratings, browse photos, and request quotes." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="OadTrip">
+        <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="42" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Explore Tours</a></li>
+        <li><a href="domestic.html">Domestic</a></li>
+        <li><a href="international.html">International</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" data-open-modal>Quick Quote</button>
+        <a href="contact.html#plan-trip" class="btn btn-primary">Plan My Trip</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div id="heroTrack" class="hero-slides">
+      <div class="hero-slide">
+        <img src="assets/images/hero-rajasthan.jpg" alt="Royal Rajasthan" />
+        <div class="container hero-content">
+          <h1>Crafted Journeys Across India & Beyond</h1>
+          <p>Curated domestic and international itineraries with verified stays, private cabs, and transparent pricing.</p>
+          <a href="contact.html#plan-trip" class="btn btn-primary">Plan My Trip</a>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="assets/images/hero-himalayas.jpg" alt="Himalayan Escapes" />
+        <div class="container hero-content">
+          <h1>Himalayan & Ladakh Expeditions</h1>
+          <p>Scenic mountain routes, handpicked boutique lodges, and 24/7 traveler assistance.</p>
+          <a href="domestic.html" class="btn btn-primary">Domestic Tours</a>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="assets/images/hero-coastal.jpg" alt="Coastal Getaways" />
+        <div class="container hero-content">
+          <h1>International Beach & City Escapes</h1>
+          <p>Flexible departure dates, custom hotel categories, and instant quote support.</p>
+          <a href="international.html" class="btn btn-outline">International Tours</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Popular Tour Collections</h2>
+        <p>Explore dedicated Domestic, International, and full itinerary pages.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="assets/images/tour-jaipur.jpg" alt="Domestic Tours" />
+          <div class="card-body">
+            <h3>Domestic Holidays</h3>
+            <p>Rajasthan, Kerala, Kashmir, and Ladakh circuits.</p>
+            <div class="price-row"><span>From ₹18,500</span><a href="domestic.html">View Page →</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/tour-dubai.jpg" alt="International Tours" />
+          <div class="card-body">
+            <h3>International Escapes</h3>
+            <p>Dubai, Bali, and Europe multi-city packages.</p>
+            <div class="price-row"><span>From ₹44,000</span><a href="international.html">View Page →</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/tour-ladakh.jpg" alt="Sample Itinerary" />
+          <div class="card-body">
+            <h3>Sample Tour Breakdown</h3>
+            <p>Day-by-day inclusions, hotel tiers, and booking terms.</p>
+            <div class="price-row"><span>6D / 5N</span><a href="tour-details.html">Tour Details →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ratings" class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="rating-box">
+        <div class="rating-score">
+          <strong>4.9</strong><span>out of 5</span>
+          <p style="color:var(--muted);font-size:0.88rem;margin-top:6px;">Based on 1,240+ trips</p>
+        </div>
+        <div>
+          <div class="bar-row"><span>5★</span><div class="bar-track"><div class="bar-fill" style="width:92%"></div></div><span>92%</span></div>
+          <div class="bar-row"><span>4★</span><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div><span>6%</span></div>
+          <div class="bar-row"><span>3★</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span>2%</span></div>
+        </div>
+      </div>
+      <div class="gallery-grid">
+        <button type="button" class="gallery-item" data-img="assets/images/gallery-1.jpg"><img src="assets/images/gallery-1.jpg" alt="Gallery 1" /></button>
+        <button type="button" class="gallery-item" data-img="assets/images/gallery-2.jpg"><img src="assets/images/gallery-2.jpg" alt="Gallery 2" /></button>
+        <button type="button" class="gallery-item" data-img="assets/images/gallery-3.jpg"><img src="assets/images/gallery-3.jpg" alt="Gallery 3" /></button>
+        <button type="button" class="gallery-item" data-img="assets/images/gallery-4.jpg"><img src="assets/images/gallery-4.jpg" alt="Gallery 4" /></button>
+      </div>
+    </div>
+  </section>
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="38" style="background:#fff;padding:4px 8px;border-radius:8px;margin-bottom:12px;" />
+          <p style="font-size:0.92rem;">Govindgarh, Alwar, Rajasthan, India</p>
+          <p style="font-size:0.92rem;">Phone: +91 9772053398</p>
+          <p style="font-size:0.92rem;">Email: info@oadtrip.com</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tours.html">Explore Tours</a></li>
+            <li><a href="domestic.html">Domestic Tours</a></li>
+            <li><a href="international.html">International Tours</a></li>
+            <li><a href="tour-details.html">Tour Details</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact & Plan My Trip</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Form Routing</h4>
+          <p style="font-size:0.88rem;">Static build includes local backup + Web3Forms hook in <code>js/app.js</code> for <code>info@oadtrip.com</code>.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 OadTrip. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="overlay">
+    <img id="lightboxImg" class="lightbox-img" alt="Expanded gallery preview" />
+  </div>
+
+  <div id="inquiryModal" class="overlay">
+    <div class="modal-box">
+      <button type="button" id="closeModal" style="position:absolute;right:14px;top:12px;border:none;background:none;font-size:1.3rem;cursor:pointer;">✕</button>
+      <h3 style="margin-bottom:10px;color:var(--teal-dark);">Quick Callback Request</h3>
+      <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">Use our full 3-step Plan My Trip wizard for custom hotel, cab, and tour inclusions.</p>
+      <a href="contact.html#plan-trip" class="btn btn-primary" onclick="document.getElementById('inquiryModal').classList.remove('open')">Go to Plan My Trip Wizard</a>
+    </div>
+  </div>
+
+  <aside class="chat-panel" aria-label="OadTrip Assistant">
+    <div class="chat-head"><span>OadTrip Assistant</span></div>
+    <div id="chatBody" class="chat-body">
+      <div class="chat-msg bot">Hi! Ask about domestic/international tours, child ages, or info@oadtrip.com form setup.</div>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Type a question..." />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

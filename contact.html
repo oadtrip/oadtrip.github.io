@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact OadTrip & 3-Step Plan My Trip Wizard</title>
+  <meta name="description" content="Submit your custom tour inquiry to OadTrip using the 3-step Plan My Trip wizard or call +91 9772053398 in Govindgarh, Alwar." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="OadTrip">
+        <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="42" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Explore Tours</a></li>
+        <li><a href="domestic.html">Domestic</a></li>
+        <li><a href="international.html">International</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" data-open-modal>Quick Quote</button>
+        <a href="contact.html#plan-trip" class="btn btn-primary">Plan My Trip</a>
+      </div>
+    </div>
+  </header>
+  <section class="page-banner"><div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+    <h1>Contact Us & Plan My Trip</h1>
+    <p>Govindgarh, Alwar, Rajasthan, India • +91 9772053398 • info@oadtrip.com</p>
+  </div></section>
+  <section id="plan-trip" class="wizard-section">
+    <div class="container">
+      <div class="wizard-card">
+        <aside class="wizard-aside">
+          <div>
+            <h3 style="color:var(--teal-dark);">How We Make Travel Simple</h3>
+            <ul class="wizard-steps">
+              <li><span class="step-num">1</span><span>Tell us your travel plans, dates & travelers.</span></li>
+              <li><span class="step-num">2</span><span>Pick hotel star rating, budget & booking window.</span></li>
+              <li><span class="step-num">3</span><span>Choose package, land inclusions & tour styles.</span></li>
+            </ul>
+          </div>
+          <div>
+            <p style="font-size:0.85rem;color:var(--muted);">CALL US FOR DETAILS</p>
+            <p style="font-size:1.35rem;font-weight:800;color:var(--teal);">+91 9772053398</p>
+            <p style="font-size:0.88rem;color:var(--muted);">Govindgarh, Alwar, Rajasthan, India</p>
+          </div>
+        </aside>
+
+        <div class="wizard-main">
+          <div id="wizardProgress" class="wizard-progress">
+            <span class="active"></span><span></span><span></span>
+          </div>
+          <form id="planTripForm">
+            <div class="wizard-step active">
+              <h2 style="margin-bottom:14px;color:var(--teal-dark);">Where do you want to go?</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="destTo">To (Destination)*</label>
+                  <input id="destTo" type="text" placeholder="e.g., Udaipur, Bali, Kashmir" required />
+                </div>
+                <div class="field">
+                  <label for="destFrom">From (Departure City)</label>
+                  <input id="destFrom" type="text" placeholder="e.g., Jaipur, Delhi, Mumbai" />
+                </div>
+                <div class="field">
+                  <label for="departureDate">Departure Date</label>
+                  <input id="departureDate" type="date" />
+                </div>
+                <div class="field">
+                  <label for="tripDays">No. Of Days</label>
+                  <input id="tripDays" type="number" min="1" max="60" value="5" />
+                </div>
+              </div>
+              <div class="stepper-row">
+                <div class="field">
+                  <label>Adults (12+ yr)</label>
+                  <div class="stepper">
+                    <button type="button" data-stepper="adults" data-delta="-1">−</button>
+                    <span id="count_adults">2</span>
+                    <button type="button" data-stepper="adults" data-delta="1">+</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label>Children (2–12 yr)</label>
+                  <div class="stepper">
+                    <button type="button" data-stepper="children" data-delta="-1">−</button>
+                    <span id="count_children">0</span>
+                    <button type="button" data-stepper="children" data-delta="1">+</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label>Infants (0–2 yr)</label>
+                  <div class="stepper">
+                    <button type="button" data-stepper="infants" data-delta="-1">−</button>
+                    <span id="count_infants">0</span>
+                    <button type="button" data-stepper="infants" data-delta="1">+</button>
+                  </div>
+                </div>
+              </div>
+              <div id="childAgesWrap" class="child-ages"></div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="travelerEmail">Email ID*</label>
+                  <input id="travelerEmail" type="email" placeholder="you@example.com" required />
+                </div>
+                <div class="field">
+                  <label for="travelerPhone">Phone No*</label>
+                  <input id="travelerPhone" type="tel" placeholder="+91 98XXXXXXXX" required />
+                </div>
+              </div>
+              <div class="wizard-actions">
+                <button type="button" id="toStep2" class="btn btn-primary">Next →</button>
+              </div>
+            </div>
+
+            <div class="wizard-step">
+              <h2 style="margin-bottom:14px;color:var(--teal-dark);">Stay & Budget Preferences</h2>
+              <div class="field">
+                <label for="travelerName">Full Name*</label>
+                <input id="travelerName" type="text" placeholder="Enter your name" required />
+              </div>
+              <div class="field">
+                <label>Preferred Hotel Category</label>
+                <div style="display:flex;flex-wrap:wrap;gap:14px;">
+                  <label><input type="radio" name="hotel" value="5 Star" /> 5 Star</label>
+                  <label><input type="radio" name="hotel" value="4 Star" checked /> 4 Star</label>
+                  <label><input type="radio" name="hotel" value="3 Star" /> 3 Star</label>
+                  <label><input type="radio" name="hotel" value="2 Star" /> 2 Star</label>
+                  <label><input type="radio" name="hotel" value="No Hotel" /> No Hotel</label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tripBudget">Budget per person (INR, without flights)</label>
+                <input id="tripBudget" type="number" min="1000" step="500" value="25000" />
+              </div>
+              <div class="wizard-actions">
+                <button type="button" id="backTo1" class="btn btn-outline">← Back</button>
+                <button type="button" id="toStep3" class="btn btn-primary">Next →</button>
+              </div>
+            </div>
+
+            <div class="wizard-step">
+              <h2 style="margin-bottom:14px;color:var(--teal-dark);">Almost Done!</h2>
+              <div class="field">
+                <label>Which type of package would you prefer?</label>
+                <div class="chips" data-group="packageType" data-mode="single">
+                  <button type="button" class="chip-btn" aria-pressed="false">Customizable Package</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Bestselling Standard Package</button>
+                </div>
+              </div>
+              <div class="field">
+                <label>What is your age group?</label>
+                <div class="chips" data-group="ageGroup" data-mode="single">
+                  <button type="button" class="chip-btn" aria-pressed="false">18-25 yrs</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">26-35 yrs</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">36-40 yrs</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">41-50 yrs</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">51-60 yrs</button>
+                </div>
+              </div>
+              <div class="field">
+                <label>What do you need in your land package? (Multi-select)</label>
+                <div class="chips" data-group="land" data-mode="multi">
+                  <button type="button" class="chip-btn" aria-pressed="false">Only Hotel</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Hotel + Cab</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Hotel + Cab + Sightseeing</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Hotel + Cab + Sightseeing + Activities</button>
+                </div>
+              </div>
+              <div class="field">
+                <label>Type of tour you want? (Multi-select)</label>
+                <div class="chips" data-group="tourType" data-mode="multi">
+                  <button type="button" class="chip-btn" aria-pressed="false">Adventure</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Beach</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Family</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Friends/Group</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Holiday</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Honeymoon/Romantic</button>
+                  <button type="button" class="chip-btn" aria-pressed="false">Wildlife</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tripNotes">Additional requirements</label>
+                <textarea id="tripNotes" rows="3" placeholder="Hotel preferences, meal requests, arrival/departure notes..."></textarea>
+              </div>
+              <div class="wizard-actions">
+                <button type="button" id="backTo2" class="btn btn-outline">← Back</button>
+                <button type="submit" class="btn btn-primary">Submit Plan →</button>
+              </div>
+            </div>
+          </form>
+          <div id="wizardResult" style="margin-top:14px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="38" style="background:#fff;padding:4px 8px;border-radius:8px;margin-bottom:12px;" />
+          <p style="font-size:0.92rem;">Govindgarh, Alwar, Rajasthan, India</p>
+          <p style="font-size:0.92rem;">Phone: +91 9772053398</p>
+          <p style="font-size:0.92rem;">Email: info@oadtrip.com</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tours.html">Explore Tours</a></li>
+            <li><a href="domestic.html">Domestic Tours</a></li>
+            <li><a href="international.html">International Tours</a></li>
+            <li><a href="tour-details.html">Tour Details</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact & Plan My Trip</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Form Routing</h4>
+          <p style="font-size:0.88rem;">Static build includes local backup + Web3Forms hook in <code>js/app.js</code> for <code>info@oadtrip.com</code>.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 OadTrip. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="overlay">
+    <img id="lightboxImg" class="lightbox-img" alt="Expanded gallery preview" />
+  </div>
+
+  <div id="inquiryModal" class="overlay">
+    <div class="modal-box">
+      <button type="button" id="closeModal" style="position:absolute;right:14px;top:12px;border:none;background:none;font-size:1.3rem;cursor:pointer;">✕</button>
+      <h3 style="margin-bottom:10px;color:var(--teal-dark);">Quick Callback Request</h3>
+      <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">Use our full 3-step Plan My Trip wizard for custom hotel, cab, and tour inclusions.</p>
+      <a href="contact.html#plan-trip" class="btn btn-primary" onclick="document.getElementById('inquiryModal').classList.remove('open')">Go to Plan My Trip Wizard</a>
+    </div>
+  </div>
+
+  <aside class="chat-panel" aria-label="OadTrip Assistant">
+    <div class="chat-head"><span>OadTrip Assistant</span></div>
+    <div id="chatBody" class="chat-body">
+      <div class="chat-msg bot">Hi! Ask about domestic/international tours, child ages, or info@oadtrip.com form setup.</div>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Type a question..." />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

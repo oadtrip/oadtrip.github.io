@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>International Tour Packages from India | OadTrip</title>
+  <meta name="description" content="Explore OadTrip international tour packages to Dubai, Bali, and Europe with custom hotel stars, transfers, and sightseeing." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="OadTrip">
+        <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="42" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Explore Tours</a></li>
+        <li><a href="domestic.html">Domestic</a></li>
+        <li><a href="international.html">International</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" data-open-modal>Quick Quote</button>
+        <a href="contact.html#plan-trip" class="btn btn-primary">Plan My Trip</a>
+      </div>
+    </div>
+  </header>
+  <section class="page-banner"><div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="tours.html">Tours</a> / <span>International</span></div>
+    <h1>International Tour Packages</h1>
+    <p>Curated overseas holidays with flexible land inclusions and dedicated trip planners.</p>
+  </div></section>
+  <section class="section"><div class="container"><div class="grid-3">
+    <article class="card"><img src="assets/images/tour-dubai.jpg" alt="Dubai" /><div class="card-body"><h3>Dubai & Desert Safari</h3><p>5D/4N • Marina cruise & city tour.</p><div class="price-row"><span>From ₹44,000</span><a href="contact.html#plan-trip">Quote →</a></div></div></article>
+    <article class="card"><img src="assets/images/tour-bali.jpg" alt="Bali" /><div class="card-body"><h3>Bali & Ubud Escape</h3><p>6D/5N • Villas, temples & beach clubs.</p><div class="price-row"><span>From ₹48,500</span><a href="contact.html#plan-trip">Quote →</a></div></div></article>
+    <article class="card"><img src="assets/images/tour-europe.jpg" alt="Europe" /><div class="card-body"><h3>Europe Grand Highlights</h3><p>9D/8N • Multi-country rail & stays.</p><div class="price-row"><span>From ₹1,29,000</span><a href="contact.html#plan-trip">Quote →</a></div></div></article>
+  </div></div></section>
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/svg/oadtrip-logo.svg" alt="OadTrip" height="38" style="background:#fff;padding:4px 8px;border-radius:8px;margin-bottom:12px;" />
+          <p style="font-size:0.92rem;">Govindgarh, Alwar, Rajasthan, India</p>
+          <p style="font-size:0.92rem;">Phone: +91 9772053398</p>
+          <p style="font-size:0.92rem;">Email: info@oadtrip.com</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tours.html">Explore Tours</a></li>
+            <li><a href="domestic.html">Domestic Tours</a></li>
+            <li><a href="international.html">International Tours</a></li>
+            <li><a href="tour-details.html">Tour Details</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact & Plan My Trip</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Form Routing</h4>
+          <p style="font-size:0.88rem;">Static build includes local backup + Web3Forms hook in <code>js/app.js</code> for <code>info@oadtrip.com</code>.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 OadTrip. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="overlay">
+    <img id="lightboxImg" class="lightbox-img" alt="Expanded gallery preview" />
+  </div>
+
+  <div id="inquiryModal" class="overlay">
+    <div class="modal-box">
+      <button type="button" id="closeModal" style="position:absolute;right:14px;top:12px;border:none;background:none;font-size:1.3rem;cursor:pointer;">✕</button>
+      <h3 style="margin-bottom:10px;color:var(--teal-dark);">Quick Callback Request</h3>
+      <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">Use our full 3-step Plan My Trip wizard for custom hotel, cab, and tour inclusions.</p>
+      <a href="contact.html#plan-trip" class="btn btn-primary" onclick="document.getElementById('inquiryModal').classList.remove('open')">Go to Plan My Trip Wizard</a>
+    </div>
+  </div>
+
+  <aside class="chat-panel" aria-label="OadTrip Assistant">
+    <div class="chat-head"><span>OadTrip Assistant</span></div>
+    <div id="chatBody" class="chat-body">
+      <div class="chat-msg bot">Hi! Ask about domestic/international tours, child ages, or info@oadtrip.com form setup.</div>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Type a question..." />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
